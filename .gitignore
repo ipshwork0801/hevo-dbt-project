@@ -1,0 +1,9 @@
+target/
+dbt_packages/
+logs/
+*.pyc
+.env
+profiles.yml
+target/
+dbt_packages/
+logs/
